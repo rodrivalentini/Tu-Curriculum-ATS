@@ -41,7 +41,7 @@ Testear en el entorno más parecido posible al de producción (un servidor HTTP 
 
 # Control de versiones:
 
-Repositorio del proyecto: (agregar acá el link a tu repo de GitHub, por ejemplo https://github.com/rodrivalentini/cv-ats-optimizer)
+Repositorio del proyecto: (agregar acá el link a tu repo de GitHub, por ejemplo https://github.com/rodrivalentini/Tu-Curriculum-ATS)
 Commit con la corrección del Router y el módulo Set Multiple Variables: (pegar link al commit específico)
 Commit o PR con el despliegue a GitHub Pages/Netlify y el ajuste de headers CORS en el webhook: (pegar link al commit o PR)
 
